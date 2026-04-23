@@ -10,7 +10,7 @@ Ahora estoy profundizando en **DevOps**, **DevSecOps** e **infraestructura como 
 
 ### Lo que uso
 
-Python · PowerShell · Bash · Docker · Terraform · Linux · Windows Server · Networking
+Python · PowerShell · Bash · Docker · Terraform · Ansible · Linux · Windows Server · Networking
 
 ### Educación
 
