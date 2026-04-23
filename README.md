@@ -1,7 +1,5 @@
 <h1 align="center">Emmanuel Martin</h1>
-<h3 align="center">Infraestructura y Automatización · DevOps · Buenos Aires, Argentina</h3>
-
-[LinkedIn](https://www.linkedin.com/in/emmanuelmartindavid1) · emmanuelmartindavid1@gmail.com
+<h3 align="center">Infraestructura y Automatización · DevOps </h3>
 
 ---
 
@@ -17,3 +15,7 @@ Python · PowerShell · Bash · Docker · Terraform · Linux · Windows Server �
 ### Educación
 
 Tecnicatura Universitaria en Programación y Sistemas — UTN Buenos Aires (2023 – 2026)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/emmanuelmartindavid1) · emmanuelmartindavid1@gmail.com
