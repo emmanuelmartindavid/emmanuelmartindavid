@@ -1,16 +1,19 @@
-## Hi there 👋
+# Emmanuel Martin
 
-<!--
-**emmanuelmartindavid/emmanuelmartindavid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Infraestructura y Automatización · DevOps · Buenos Aires, Argentina
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/emmanuelmartindavid1) · emmanuelmartindavid1@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Estoy trabajando en infraestructura bancaria de alta disponibilidad, automatizando despliegues y operaciones a escala nacional con Python y PowerShell. Vengo de provisionar más de 500 servidores Windows Server y reducir un 80% los tiempos de procesos manuales.
+
+Ahora estoy profundizando en **DevOps**, **DevSecOps** e **infraestructura como código** — incorporando CI/CD, Terraform, Docker y prácticas de seguridad en el ciclo de desarrollo.
+
+### Lo que uso
+
+Python · PowerShell · Bash · Docker · Terraform · Linux · Windows Server · Hyper-V · Active Directory · Networking
+
+### Educación
+
+Tecnicatura Universitaria en Programación y Sistemas — UTN Buenos Aires (2023 – 2026)
